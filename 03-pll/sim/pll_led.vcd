@@ -1,0 +1,93 @@
+$date
+	Sun Dec 27 10:56:02 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module pll_led_tb $end
+$var wire 1 ! locked $end
+$var wire 1 " led $end
+$var wire 1 # clk_out $end
+$var reg 1 $ clk_in $end
+$var reg 1 % rst_n $end
+$var integer 32 & first_rise [31:0] $end
+$var integer 32 ' second_rise [31:0] $end
+$scope module dut $end
+$var wire 1 $ clk_in $end
+$var wire 1 % rst_n $end
+$var wire 1 ! locked $end
+$var wire 1 # clk_out $end
+$var reg 32 ( counter [31:0] $end
+$var reg 1 " led $end
+$scope module pll_inst $end
+$var wire 1 $ clk_in $end
+$var wire 1 % rst_n $end
+$var reg 1 # clk_out $end
+$var reg 2 ) lock_count [1:0] $end
+$var reg 1 ! locked $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx )
+bx (
+bx '
+bx &
+1%
+0$
+x#
+x"
+x!
+$end
+#1000
+0!
+0#
+b0 )
+0"
+b0 (
+0%
+#5000
+1$
+#10000
+0$
+#12000
+1%
+#15000
+b1 )
+1$
+#20000
+0$
+#25000
+b10 )
+1$
+#30000
+0$
+#35000
+1!
+1$
+#40000
+0$
+#45000
+b1 (
+b101101 &
+1#
+1$
+#50000
+0$
+#55000
+0#
+1$
+#60000
+0$
+#65000
+1"
+b0 (
+b1000001 '
+1#
+1$
+#66000
