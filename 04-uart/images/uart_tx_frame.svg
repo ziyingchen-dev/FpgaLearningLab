@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">UART 8N1 transmit frame for byte A5</title>
+  <desc id="desc">The TX line is idle high, sends a low start bit, data bits 1 0 1 0 0 1 0 1 least-significant bit first, then a high stop bit.</desc>
+  <rect width="1000" height="300" rx="16" fill="#0b1020"/>
+  <text x="36" y="42" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="23" font-weight="700">UART transmit · 8N1 frame</text>
+  <text x="36" y="68" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Example byte: 8'hA5 · least-significant bit sent first · one bit cell = CLKS_PER_BIT clocks</text>
+  <text x="62" y="159" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="16" font-weight="700">TX</text>
+
+  <rect x="110" y="105" width="85" height="125" fill="#172033"/>
+  <rect x="195" y="105" width="85" height="125" fill="#31233a"/>
+  <rect x="280" y="105" width="85" height="125" fill="#14372e"/>
+  <rect x="365" y="105" width="85" height="125" fill="#31233a"/>
+  <rect x="450" y="105" width="85" height="125" fill="#14372e"/>
+  <rect x="535" y="105" width="85" height="125" fill="#31233a"/>
+  <rect x="620" y="105" width="85" height="125" fill="#31233a"/>
+  <rect x="705" y="105" width="85" height="125" fill="#14372e"/>
+  <rect x="790" y="105" width="85" height="125" fill="#31233a"/>
+  <rect x="875" y="105" width="85" height="125" fill="#14372e"/>
+  <rect x="960" y="105" width="85" height="125" fill="#172033"/>
+  <g stroke="#334155" stroke-width="1">
+    <path d="M110 105V230 M195 105V230 M280 105V230 M365 105V230 M450 105V230 M535 105V230 M620 105V230 M705 105V230 M790 105V230 M875 105V230 M960 105V230 M1045 105V230"/>
+  </g>
+  <path d="M70 135 H195 V200 H280 V135 H365 V200 H450 V135 H535 V200 H620 V200 H705 V135 H790 V200 H875 V135 H1045" fill="none" stroke="#4ade80" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#f8fafc" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <text x="152.5" y="185">1</text><text x="237.5" y="185">0</text><text x="322.5" y="185">1</text>
+    <text x="407.5" y="185">0</text><text x="492.5" y="185">1</text><text x="577.5" y="185">0</text>
+    <text x="662.5" y="185">0</text><text x="747.5" y="185">1</text><text x="832.5" y="185">0</text>
+    <text x="917.5" y="185">1</text>
+  </g>
+  <g fill="#cbd5e1" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <text x="152.5" y="253">Idle</text><text x="237.5" y="253">Start</text>
+    <text x="322.5" y="253">d0</text><text x="407.5" y="253">d1</text><text x="492.5" y="253">d2</text>
+    <text x="577.5" y="253">d3</text><text x="662.5" y="253">d4</text><text x="747.5" y="253">d5</text>
+    <text x="832.5" y="253">d6</text><text x="917.5" y="253">d7</text><text x="1002.5" y="253">Stop</text>
+  </g>
+  <text x="36" y="283" fill="#94a3b8" font-family="Arial, sans-serif" font-size="12">Cell labels show logic level; frame order is Idle → Start → d0…d7 → Stop → Idle.</text>
+</svg>
